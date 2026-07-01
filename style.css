@@ -1,0 +1,609 @@
+.nav{
+    background: #ccc;
+}
+*{
+    margin: 0;
+}
+.nav5{
+    background-color: #000;
+    display: flex;
+}
+.nav3{
+    background: #000;
+    color: #fff; 
+    padding: 10px 5px;
+    font-size: 17px;
+}
+.w3-bar{
+    color: white;
+    padding: 8px 15px;
+   cursor: pointer;
+}
+.w3-right{
+    float: right;
+}
+.w3-bar:hover{
+    background-color: #ccc;
+}
+.nav4{
+    display: flex;
+   
+}
+.beginning {
+    text-align: center;
+   padding: 30px 0;
+   background-color: white;
+}
+.beginning h1{
+    font-size: 44px;
+   
+   margin-bottom: 10px;
+   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; 
+}
+.beginning h6{
+    font-size: 16px;
+   font-family: oswald;
+   margin-bottom: 50px;
+}
+.beginning h6 strong{
+    background: black;
+    color: white;
+    padding: 2px 4px;
+
+}
+.img {
+    height: 1050px;
+   background: url(https://www.w3schools.com/w3images/jane.jpg);
+   background-size: cover;
+   padding: 10px;
+   display: flex;
+   justify-content: start;
+   align-items: center;
+  
+}
+.img h2{
+    color: #fff;
+    font-size: 36px;
+    padding: 20px;
+}
+.img h1{
+    color: white;
+    font-size: 50px;
+   padding: 0 20px;
+  
+}
+.img .inp{
+    width: 113px;
+    background: #ccc;
+    color: black;
+    font-size: 16px;
+    text-align: center;
+    cursor: pointer;
+    padding: 12px;
+    margin: 10px 20px;
+}
+.inp:hover{
+    background: #fff;
+}
+.nav2{
+    padding: 30px ;
+    display: flex;
+}
+.text-1{
+    background: white;
+    color: black;
+    width: 90%;
+    padding: 10px 20px;
+   
+}
+.text-1 h2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+.text-1 h4{
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+}
+.text-1 h4 strong{
+    color: #ccc;
+}
+.text-1 img{
+    width: 100%;
+    padding-top: 16px;
+    padding-bottom: 16px;  
+}
+.text-1 p {
+  font-size: 17px;
+  font-family: "Open Sans";
+  text-align: justify;
+  line-height: 1.5;
+  padding: 5px;
+}
+.border{
+    border: none;
+    border: 1px solid #ccc;
+    margin: 30px 0;
+}
+.img5{
+    display: flex;
+    text-align: justify;
+}
+.text2{
+    width: 100%;
+    background-color: black;
+    color: white;
+    margin: 20px 0;
+}
+.text2 img{
+    width: 100%;
+   
+}
+.text2 h2{
+    font-size: 16px;
+    font-family: "Open Sans";
+   padding: 10px;
+}
+.text2 p{
+    font-size: 15px;
+    font-family: "Open Sans";
+    display: flex;
+    justify-content: space-between;
+    padding: 10px ;
+}
+.replies{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    cursor: pointer;
+}
+.replies .left{
+    background: #fff;
+    color: #000;
+    border: none;
+    border: 1px solid #ccc;
+    padding: 5px; 
+    cursor: pointer;
+}
+.replies .right{
+    background: black;
+    color: white;
+    padding: 10px;
+}
+.replies .right span{
+    background: white;
+    color: black;
+    padding: 4px;
+    margin: 4px;
+   
+}
+.replies :hover{
+    background-color: #ccc;
+}
+.w3{
+    display: flex;
+}
+.w3 img{
+    height: 100px;
+}
+.w12{
+   padding: 15px 8px;
+}
+.left{
+    padding: 0;
+}
+.right{
+    padding: 0;
+}
+.text4{
+    width: 90%;
+    background-color: #fff;
+    color: black;
+    padding: 20px;
+    margin: 20px 0;
+}
+.text4 h2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   font-family: oswald;
+   font-size: 20px;
+}
+.text4 h4{
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: oswald;
+    font-size: 17px;
+}
+.text4 h4 strong{
+    color: #ccc;
+}
+.text4 img{
+    width: 100%;
+    padding: 10px 0;
+}
+.text4 p{
+    font-size: 17px;
+    font-family: oswald;
+    text-align: justify;
+    line-height: 1.5;
+    padding: 6px;
+    
+}
+.w10{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.w10 .left{
+    background: #fff;
+    color: #000;
+    border: none;
+    border: 1px solid #ccc;
+    padding: 5px; 
+    cursor: pointer;
+}
+.w10 .right{
+    background: #000;
+    color: #fff;
+    padding: 10px;
+}
+.w10 .right span{
+    background: white;
+    color: black;
+    padding: 4px;
+    margin: 4px;
+}
+.w10 :hover{
+    background-color: #ccc;
+}
+.text5{
+    width: 90%;
+    background-color: #fff;
+    color: black;
+    padding: 10px 20px;
+   
+}
+.text5 h2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   font-family: oswald;
+   font-size: 20px;
+}
+.text5 h4{
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: oswald;
+    font-size: 17px;
+}
+.text5 h4 strong{
+    color: #ccc;
+}
+.text5 img{
+    width: 100%;
+    padding: 10px 0;
+}
+.text5 p{
+    font-size: 17px;
+    font-family: oswald;
+    text-align: justify;
+    line-height: 1.5;
+    padding: 6px;
+}
+.text5 p strong{
+    color: #000;
+}
+.w9{
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+.w9 .left{
+    background: #fff;
+    color: #000;
+    border: none;
+    border: 1px solid #ccc;
+}
+.w9 .right{
+    background: #000;
+    color: #fff;
+    padding: 10px;
+}
+.w9 .right span{
+    background: #fff;
+    color: #000;
+    margin: 4px;
+    padding: 4px ;
+}
+.w9 :hover{
+    background: #ccc;
+}
+.text3{
+    background: white;
+    color: black;
+    width: 100%;
+    margin: 20px 0;
+}
+.w4{
+    background: #000;
+    color: #fff;
+    font-size: 16px;
+    padding: 15px;
+}
+.w5{
+    background-color: #fff;
+    color: #000;
+   
+}
+.ww{
+    border-bottom: 1px solid #ccc;
+    display: flex;
+    width: 100%;
+   
+}
+.w6{
+    width: 50px;
+   padding: 10px;
+}
+.w7{
+    padding: 15px 8px;
+}
+.ww1{
+    display: flex;
+    border-bottom: 1px solid #ccc;
+    width: 100%;
+}
+.w8{
+    width: 50px;
+    padding: 10px;
+}
+.ww2{
+    padding: 15px 8px;
+}
+.ww3{
+    display: flex;
+    border-bottom: 1px solid #ccc;
+    width: 100%;
+}
+.ww4{
+    width: 50px;
+    padding: 10px;
+}
+.ww5{
+    padding: 15px 8px;
+}
+.ww6{
+    display: flex;
+    border-bottom: 1px solid #ccc;
+    width: 100%;
+}
+.ww7{
+    width: 50px;
+    padding: 10px;
+}
+.ww8{
+    padding: 15px 8px;
+}
+.text6{
+    width: 100%;
+    background-color: #fff;
+    color: #000;
+    margin: 20px 0;
+}
+.w11{
+    background-color: #000;
+    color: #fff;
+    padding: 15px ;
+    font-size: 16px;
+    line-height: 1.5;
+}
+.w13{
+    background: #fff;
+    color: #000;
+    height: 220px;
+}
+.w14{
+    background: #ccc;
+    color: #000;
+    height: 200px;
+    margin: 20px 20px;
+}
+.w14 h3{
+    text-align: center;
+    padding: 80px 0;
+    font-family: oswald;
+    font-size: 15px;
+    line-height: 1.5;
+}
+.w15{
+    background: white;
+    color: black;
+    height: 200px;
+    margin: 20px 0;
+    width: 100%;
+}
+.w16{
+    background: black;
+    color: white;
+   padding: 15px;
+  
+}
+.w16 h2{
+    font-size: 18px;
+}
+.w33{
+    line-height: 2.5;
+    display: inline-block;
+    padding-left: 8px;
+    padding-right: 8px;
+    text-align: justify;
+}
+.w33 span{
+   
+   background: #ccc;
+}
+.tag{
+    color: black;
+}
+.tag strong{
+    background-color: #000;
+    color: #fff;
+    font-size: 18px;
+    box-sizing: inherit;
+}
+.text7{
+    background: white;
+    color: black;
+
+    margin: 20px 0;
+    width: 100%;
+}
+.text7 h2{
+    background-color: #000;
+    color: #fff;
+    padding: 15px;
+    font-size: 18px;
+}
+.text8{
+    background-color: #fff;
+    padding: 8px;
+}
+img{width: 100%;}
+.img1{
+    padding: 8px ;
+    margin: 5px;
+    width: 45%;
+}
+.img2{
+    padding: 8px;
+    margin: 5px;
+    width: 45%;
+}
+.img3{
+    padding: 8px;
+    margin: 5px;
+}
+.img4{
+    padding: 8px;
+    margin: 5px;
+}
+.flw{
+    background-color: #fff;
+    color: #000;
+    margin: 20px 0;
+    width: 100%;
+}
+.flw h2{
+    background: #000;
+    color: #fff;
+    padding: 15px;
+    font-size: 18px;
+}
+.flw1{
+    padding: 10px;
+    font-size: 24px;
+    line-height: 1.5;
+}
+.flw1 :hover{
+    color: #ccc;
+}
+.flw2{
+    background-color: #fff;
+    color: #000;
+    margin: 20px 0;
+    width: 100%;
+}
+.flw2 h2{
+    background: #000;
+    color: #fff;
+    padding: 15px;
+    font-size: 18px;
+}
+.text10{
+    background-color: #fff;
+    color: #000;
+    margin: 16px;
+    padding: 5px;
+}
+.text10 p{
+    padding: 5px;
+}
+ .inp{
+    width: 100%;
+    border: 1px solid #ccc;
+    padding: 10px 0;
+}
+.sign{
+    display: flex;
+    justify-content: center;
+    background: red;
+    color: #fff;
+    font-size: 16px;
+    padding: 10px;
+    border: 1px solid red;
+    width: 100%;
+    margin: 0 auto;
+    cursor: pointer;
+}
+.sign:hover{
+    background: #ccc;
+    border: 1px solid #ccc;
+}
+.row{
+    background-color: #616161;
+    height: 100px;
+    padding: 30px;
+}
+.row1{
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+}
+.row2{
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+}
+.to{
+   padding: 15px;
+   margin: 0 20px;
+   background-color: #000;
+   color: #fff;
+   width: 100px;
+}
+.to:hover{
+    background: #ccc;
+    color: #000;
+}
+.to1{
+    padding: 20px;
+    color: #fff;
+}
+@media only screen and (max-width: 600px) {
+  .nav3 {
+    display: none;
+  }
+  .nav2{
+    display: block;
+  }
+  .img{
+    height: 30vh;
+  }
+  .img h1{
+    display: none;
+  }
+  .img5{
+    display: block;
+  }
+  .w3{
+    width: 100px;
+  }
+
+}
